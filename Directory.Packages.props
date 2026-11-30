@@ -3,16 +3,16 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
     <!-- Shared version variables to keep families aligned. -->
-    <AspireVersion>13.4.6</AspireVersion>
+    <AspireVersion>17.0.0</AspireVersion>
     <OpenTelemetryVersion>1.10.0</OpenTelemetryVersion>
   </PropertyGroup>
   <ItemGroup Label="Data access (SQLite + Dapper)">
-    <PackageVersion Include="MessagePack" Version="2.5.303" />
+    <PackageVersion Include="MessagePack" Version="2.5.307" />
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.12" />
     <PackageVersion Include="Dapper" Version="2.1.89" />
   </ItemGroup>
   <ItemGroup Label="Resilience, hosting, service discovery, rate limiting (first-party)">
-    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
     <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="10.10.0" />
     <PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="10.10.0" />
     <PackageVersion Include="System.Threading.RateLimiting" Version="10.0.12" />
